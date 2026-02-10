@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Jogo Jokenpô - Dev Club</title>
+</head>
+
+<body>
+
+    <div class="app">
+        <h1>Jogo JokenPô</h1>
+        <p>Escolha sua jogada:</p>
+
+        <img class="hand" id="rock" src="./img/fist.png" alt="Pedra" onclick="play('pedra')">
+        <img class="hand" id="paper" src="./img/hello.png" alt="Papel" onclick="play('papel')">
+        <img class="hand" id="scissors" src="./img/victory.png" alt="Tesoura" onclick="play('tesoura')">
+
+        <p id="resultado"></p>
+       
+        <p class="jogador_score"> Sua Pontuação: <span>0</span> </p>
+        <p class="computador_score"> Computador Pontuação: <span>0</span> </p>
+    </div>
+
+</body>
+
+<script src = "./scripts.js"></script>
+
+</html>

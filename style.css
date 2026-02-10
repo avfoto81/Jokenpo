@@ -1,0 +1,92 @@
+/* Criar o CSS do jogo JokenPô */
+
+/* Estilos para o corpo da página */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #87CEEB, #f0f0f0);
+    display: flex; /* Usar flexbox para centralizar o conteúdo horizontalmente */
+    flex-direction: column;
+    align-items: center; /* Centralizar horizontalmente */
+    justify-content: center; /* Centralizar verticalmente */
+    height: 100vh;
+    margin: 0;
+}
+
+.app {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 20px;
+
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Estilos para o título do jogo */
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+#rock {
+    background-color: #8567b6;
+}
+
+#paper {
+    background-color: #64b185;
+}
+
+#scissors {
+    background-color: #ffbb00;
+}
+
+/* Estilos para os botões de escolha, um ao lado do outro   */
+
+.hand { 
+    width: 100px;
+    height: 100px;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+    padding: 5px;
+    border: 0px solid #333;
+    border-radius: 20%;
+    transition: opacity 0.3s; /* Adicionar transição para a opacidade */
+}
+
+.hand:hover { /* Efeito de hover para aumentar o tamanho da mão */
+    transform: scale(1.1); 
+    opacity: 0.5;
+}
+
+.hand:active { /* Efeito de clique para diminuir o tamanho da mão */
+    transform: scale(0.9);
+}
+
+.score span{
+    font-weight: bold;
+    font-size: 18px;
+    color: #3156f8;
+    margin-top: 20px;
+}
+
+.computer_score span{
+    margin-top: 20px;
+    font-size: 18px;
+    color: #f83535;
+}
+
+/* Estilos para exibir a(s) imagem(ns) do resultado do jogo */
+#resultado {
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+#resultado img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    border-radius: 12px;
+}
